@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 24
+  productGUID: a1b2c3d4e5f6789012345678abcdef01
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  AndroidEnableSustainedPerformanceMode: 0
+  defaultScreenOrientation: 3
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
+  companyName: IndieStudio
+  productName: PixelAdventure
+  defaultCursor: {fileID: 0}
+  cursorHotspot: {x: 0, y: 0}
+  m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.20392157, a: 1}
+  m_ShowUnitySplashScreen: 1
+  m_ShowUnitySplashLogo: 1
+  m_SplashScreenOverlayOpacity: 1
+  m_SplashScreenAnimation: 1
+  m_SplashScreenLogoStyle: 1
+  m_SplashScreenDrawMode: 0
+  m_SplashScreenBackgroundAnimationZoom: 1
+  m_SplashScreenBackgroundAnimationZoomAmount: 1
+  m_SplashScreenBackgroundResize: 0
+  m_SplashScreenBackgroundCustomSprite: {fileID: 0}
+  m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.20392157, a: 1}
+  m_SplashScreenLogo: {fileID: 0}
+  m_SplashScreenLogoAlpha: 1
+  m_SplashScreenAnimationRotation: 0
+  m_SplashScreenAnimationScale: 1
+  m_SplashScreenAnimationMove: 0
+  m_SplashScreenAnimationState: 0
+  m_SplashScreenLogoAnimationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  bundleVersion: 0.1
+  preloadedAssets: []
+  metroInputSource: 0
+  wsaTransparentSwapchain: 0
+  m_HolographicPauseOnTrackingLoss: 1
+  xboxOneDisableKinectGpuReservation: 1
+  xboxOneEnable7thCore: 1
+  vrSettings:
+    enable360StereoCapture: 0
+  isWsaHolographicRemotingEnabled: 0
+  enableFrameTimingStats: 0
+  enableOpenGLProfilerGPUAccumulation: 0
+  useHDRDisplay: 0
+  D3DHDRBitDepth: 0
+  m_ColorSpace: 0
+  m_EditorGizmoRaycasts: 1
+  m_SpritePackerMode: 2
+  m_SpritePackerPaddingPower: 1
+  m_EtcTextureCompressorBehavior: 1
+  m_EtcTextureFastCompressor: 1
+  m_EtcTextureNormalCompressor: 2
+  m_EtcTextureBestCompressor: 4
+  m_ProjectGenerationIncludedExtensions: txt;xml;fnt;cd;asmdef;asmref;rsp
+  m_ProjectGenerationRootNamespace: 
+  m_CollabEditorSettings:
+    inProgressEnabled: 1
+  m_EnableTextureStreamingInEditMode: 1
+  m_EnableTextureStreamingInPlayMode: 1
+  m_AsyncShaderCompilation: 1
+  m_AsyncShaderCompilatioV2: 0
+  m_GraphicsJobs: 1
+  m_GraphicsJobMode: 0
+  m_FrameThreadingMode: 0
+  m_NewInputSystem: 1
+  m_SpriteMaskCutoff: 0.01
+  m_DefaultScreenResolutionWidth: 640
+  m_DefaultScreenResolutionHeight: 360
+  m_DefaultScreenWidth: 640
+  m_DefaultScreenHeight: 360
+  m_MacRetinaSupport: 1
+  m_MacFullscreenMode: 2
+  m_MetalEditorSupport: 1
+  m_MetalSupport: 1
+  m_MetalFramebufferOnly: 1
+  m_MetalSharedBufferSyncInterval: 0
+  m_OpenGLES3Support: 0
+  m_OpenGLES3Compute: 0
+  m_OpenGLES3Multiview: 0
+  m_TelemetryEnabled: 0
+  scriptCompileDefines: {}
+  m_TextureCompression: 1
+  m_BuildTargetGraphicsAPIs:
+  - m_BuildTarget: AndroidPlayer
+    m_APIs: 150000000b000000
+    m_Automatic: 1
+  - m_BuildTarget: iOSSupport
+    m_APIs: 10000000
+    m_Automatic: 1
+  - m_BuildTarget: WindowsStandaloneSupport
+    m_APIs: 0200000015000000
+    m_Automatic: 0
+  m_BuildTargetGraphicsJobMode:
+  - m_BuildTarget: MacStandaloneSupport
+    m_GraphicsJobMode: 0
+  - m_BuildTarget: Switch
+    m_GraphicsJobMode: 0
+  - m_BuildTarget: MetroSupport
+    m_GraphicsJobMode: 0
+  - m_BuildTarget: AppleTVSupport
+    m_GraphicsJobMode: 0
+  - m_BuildTarget: PS4Player
+    m_GraphicsJobMode: 0
+  - m_BuildTarget: PS5Player
+    m_GraphicsJobMode: 0
+  - m_BuildTarget: XboxOnePlayer
+    m_GraphicsJobMode: 0
+  - m_BuildTarget: GameCoreXboxOneSupport
+    m_GraphicsJobMode: 0
+  - m_BuildTarget: GameCoreScarlettSupport
+    m_GraphicsJobMode: 0
+  - m_BuildTarget: CloudRendering
+    m_GraphicsJobMode: 0
+  - m_BuildTarget: WindowsStandaloneSupport
+    m_GraphicsJobMode: 0
+  m_BuildTargetGraphicsJobModeV2:
+  - m_BuildTarget: PS5Player
+    m_GraphicsJobMode: 0
+  m_SwitchNvidiaDriver: 0
+  m_SwitchMaxQueuedFrames: 3
+  m_SwitchGraphicsMemorySize: 0
+  m_SwitchNVNShaderPlatformGraphicsMemory: 0

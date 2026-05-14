@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6898470455616674116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+ m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b8b9507606dc9f4fbb7a07b2564e094, type: 3}
+  m_Name: PlayerControls
+  m_EditorClassIdentifier: 
+  m_Actions:
+  - m_Name: Move
+    m_Type: 0
+    m_Binding: 
+    m_Flags: 0
+  - m_Name: Jump
+    m_Type: 1
+    m_Binding: 
+    m_Flags: 0
+  - m_Name: Drop
+    m_Type: 1
+    m_Binding: 
+    m_Flags: 0
+  - m_Name: Pause
+    m_Type: 1
+    m_Binding: 
+    m_Flags: 0
+  m_Bindings:
+  - m_Name: Move
+    m_Id: d5f0e7fc-2e9e-4a9b-8c6e-5c8d7e6f4a3b
+    m_Path: <Keyboard>/a
+    m_Interactions: 
+    m_Processors: 
+    m_Groups: 
+    m_Action: Move
+    m_Flags: 0
+  - m_Name: 1D Axis
+    m_Id: e6f1d5a0-7b8c-4d3e-9f2a-1b3c4d5e6f7a
+    m_Path: 1DAxis
+    m_Interactions: 
+    m_Processors: 
+    m_Groups: 
+    m_Action: Move
+    m_Flags: 4
+  - m_Name: Negative
+    m_Id: a1b2c3d4-e5f6-7890-abcd-ef0123456789
+    m_Path: <Keyboard>/a
+    m_Interactions: 
+    m_Processors: 
+    m_Groups: 
+    m_Action: Move
+    m_Flags: 8
+  - m_Name: Positive
+    m_Id: b2c3d4e5-f6a7-8901-bcde-f01234567890
+    m_Path: <Keyboard>/d
+    m_Interactions: 
+    m_Processors: 
+    m_Groups: 
+    m_Action: Move
+    m_Flags: 8
+  m_ControlSchemes: []
